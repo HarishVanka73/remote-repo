@@ -29,7 +29,7 @@ const CodeMirror = createReactClass({
 	},
 	getDefaultProps () {
 		return {
-			preserveScrollPosition: false,
+			preserveScrollPosition: true,
 		};
 	},
 	getCodeMirrorInstance () {
